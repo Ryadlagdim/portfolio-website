@@ -2,6 +2,12 @@
 
 My personal portfolio as a full-stack web developer. Plain HTML, CSS and JavaScript: no build step, deployable as-is on GitHub Pages.
 
+## Screenshots
+
+![Home](screenshots/home.png)
+
+![Mobile](screenshots/mobile.png)
+
 ## Features
 
 - Responsive single-page layout (hero, about, skills, projects, contact)
