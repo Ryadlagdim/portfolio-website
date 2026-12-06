@@ -1,5 +1,7 @@
 # Portfolio Website
 
+**Live demo:** [https://ryadlagdim.github.io/portfolio-website/](https://ryadlagdim.github.io/portfolio-website/)
+
 My personal portfolio as a full-stack web developer. Plain HTML, CSS and JavaScript: no build step, deployable as-is on GitHub Pages.
 
 ## Screenshots
