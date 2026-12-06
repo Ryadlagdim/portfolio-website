@@ -75,3 +75,9 @@ h2 { font-weight:400; font-style:italic; }
 .skill-grid li { font-family:Georgia,serif; font-style:italic; }
 .project-card { border-top:4px solid var(--accent); } .project-card:hover { transform:none; border-color:var(--accent); }
 .nav { border-bottom:1px solid rgba(128,110,90,.3); }
+
+/* Responsive */
+.nav a, .brand { padding:10px 4px; display:inline-block; }
+#theme-toggle { min-width:40px; min-height:40px; }
+@media (max-width:560px) { .nav { flex-wrap:wrap; gap:4px; } .nav nav { gap:6px; flex-wrap:wrap; } h1 { font-size:34px; } }
+@media (min-width:1400px) { html { font-size:18px; } }

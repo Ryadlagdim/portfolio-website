@@ -10,6 +10,10 @@ My personal portfolio as a full-stack web developer. Plain HTML, CSS and JavaScr
 
 ![Mobile](screenshots/mobile.png)
 
+Responsive from 375px phones to wide desktops:
+
+<img src="screenshots/mobile-375.png" alt="Mobile view" width="260">
+
 ## Features
 
 - Responsive single-page layout (hero, about, skills, projects, contact)
